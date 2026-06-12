@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<launch>
+
+<node pkg="puzzlebot_line_ai" exec="line_detect" output="screen"> 
+</node>
+
+<node pkg="puzzlebot_line_ai" exec="zebra_detect" output="screen"> 
+</node>
+
+<node pkg="puzzlebot_line_ai" exec="yolo_iden" output="screen"> 
+</node>
+
+<node pkg="puzzlebot_line_ai" exec="follower_logic" output="screen"> 
+</node>
+
+
+</launch>
